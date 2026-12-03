@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="realtime-airquality-alerting — animated doodle">
+
+  <path d="M70 96 Q60 66 92 62 Q100 36 132 44 Q150 22 176 40 Q204 34 208 62 Q236 66 230 96 Z" fill="#74c0fc" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+  <g>
+    <path d="M96 164 A44 44 0 0 1 184 164" fill="none" stroke="#111111" stroke-width="3"/>
+    <path d="M140 164 L140 128" stroke="#ff8796" stroke-width="4" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="-38 140 164;38 140 164;-38 140 164" dur="2.4s" repeatCount="indefinite"/></path>
+    <circle cx="140" cy="164" r="6" fill="#111111"/>
+  </g>
+  <g>
+    <path d="M232 128 Q232 106 248 106 Q264 106 264 128 L264 138 L232 138 Z" fill="#ffd477" stroke="#111111" stroke-width="3" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" values="-8 248 108;8 248 108;-8 248 108" dur="0.7s" repeatCount="indefinite"/></path>
+    <circle cx="248" cy="146" r="5" fill="#111111"/>
+    <path d="M222 116 l-6 -6 M274 116 l6 -6" stroke="#111111" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>
